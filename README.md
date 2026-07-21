@@ -1,4 +1,4 @@
-# Medical Insurance Charges Prediction — Multiple Linear Regression
+# Medical Insurance Cost Prediction using-Multiple Linear Regression
 
 ## Objective
 An insurance company wants to estimate medical insurance charges for customers
@@ -35,9 +35,9 @@ and region.
 ## Results
 | Metric | Value |
 |---|---|
-| MAE | 4181.19 |
-| MSE | 33,596,915.85 |
-| R² Score | 0.7836 |
+| MAE | $4,182.09|
+| MSE | 	$33,580,951.15 |
+| R² Score | 0.7835 |
 
 **Observations:**
 - The model explains about 78% of the variance in insurance charges
@@ -50,16 +50,7 @@ and region.
 
 ![Actual vs Predicted Charges](actual_vs_predicted.png)
 
+![Residual Plot](actual_vs_predicted.png)
+
 ## Conclusion
-This project used Multiple Linear Regression to predict medical insurance
-charges from customer attributes. The model achieved an R² score of about
-0.78, meaning it captures most of the variance in charges but leaves some
-unexplained. Smoking status emerged as the single strongest predictor, with
-smokers incurring dramatically higher charges than non-smokers, followed by
-BMI, age, and number of children. Sex and region had comparatively minor
-effects. A key limitation of Linear Regression here is its assumption of a
-linear, additive relationship between features and charges; in reality, the
-interaction between smoking and BMI produces a sharp, non-linear jump in
-cost that a linear model tends to underpredict. Non-linear models (e.g.,
-polynomial regression, random forests, or gradient boosting) could likely
-capture these interactions better and improve predictive accuracy.
+This Multiple Linear Regression model successfully predicts medical insurance charges with an R² score of 0.7835, explaining 78.35% of the variance in the data. The analysis reveals that the 'smoker' feature has the most significant positive coefficient, confirming that smokers pay substantially higher insurance premiums. Age and BMI also show positive correlations with charges, indicating that older individuals and those with higher body mass indices tend to incur higher medical costs. The number of children and region have comparatively smaller effects.
