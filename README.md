@@ -48,7 +48,7 @@ and region.
   fairly well but tends to underpredict charges for smokers with high BMI,
   suggesting a nonlinear relationship the linear model can't fully capture.
 
-![Actual vs Predicted Charges](actual_vs_predicted.png)
+![Actual vs Predicted Charges]([actual_vs_predicted.png](https://github.com/Pankajdixit11/AIML-Assignment-1/blob/114140c61d053062a05d81150f4f26356332fd30/Actual_vs_Predicted.png))
 
 ![Residual Plot]([actual_vs_predicted.png](https://github.com/Pankajdixit11/AIML-Assignment-1/blob/0ea156e88a346ac9defee6843d8beec2f1b05ffd/Residual%20Plot.png))
 
