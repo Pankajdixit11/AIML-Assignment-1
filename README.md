@@ -50,7 +50,7 @@ and region.
 
 ![Actual vs Predicted Charges](actual_vs_predicted.png)
 
-![Residual Plot](actual_vs_predicted.png)
+![Residual Plot]([actual_vs_predicted.png](https://github.com/Pankajdixit11/AIML-Assignment-1/blob/0ea156e88a346ac9defee6843d8beec2f1b05ffd/Residual%20Plot.png))
 
 ## Conclusion
 This Multiple Linear Regression model successfully predicts medical insurance charges with an R² score of 0.7835, explaining 78.35% of the variance in the data. The analysis reveals that the 'smoker' feature has the most significant positive coefficient, confirming that smokers pay substantially higher insurance premiums. Age and BMI also show positive correlations with charges, indicating that older individuals and those with higher body mass indices tend to incur higher medical costs. The number of children and region have comparatively smaller effects.
